@@ -1,0 +1,7 @@
+PySide6
+mss
+numpy
+rapidocr-onnxruntime
+pyttsx3
+pynput
+pywin32
